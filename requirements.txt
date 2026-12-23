@@ -1,0 +1,3 @@
+# Versiones probadas. Para instalar el paquete con rangos flexibles: pip install .
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
