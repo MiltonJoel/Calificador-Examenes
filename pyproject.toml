@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calificador-examenes"
+version = "1.0.0"
+description = "Califica exámenes multiple choice a partir de una foto de la hoja de respuestas (OpenCV + NumPy)."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Milton Pacheco" }]
+dependencies = [
+    "numpy>=2.0",
+    "opencv-python-headless>=4.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+exe = ["pyinstaller>=6"]
+
+[project.scripts]
+calificador = "calificador.cli:main"
+
+[project.gui-scripts]
+calificador-gui = "calificador.gui:main"
+
+[tool.setuptools]
+packages = ["calificador"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "B", "UP"]
