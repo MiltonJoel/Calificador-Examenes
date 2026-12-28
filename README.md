@@ -1,14 +1,27 @@
-# Calificador de Exámenes
+# Calificador de exámenes con OpenCV
 
-Califica exámenes multiple choice a partir de una foto de la hoja de respuestas.
-Usa OpenCV y NumPy para encontrar la tabla, corregir la perspectiva y leer qué
-burbuja está marcada en cada fila; después compara contra una clave en JSON y
-calcula la nota.
+Lee hojas de opción múltiple desde una foto, compara las marcas con una clave JSON
+y calcula la nota. Funciona localmente con Python y NumPy. Podés corregir un lote
+desde la terminal, usar la ventana de Tkinter o integrar el lector en otro programa.
 
-Se puede usar con ventana (Tkinter) o desde la línea de comandos, y procesa
-varias fotos de una vez.
+[![Pruebas en Ubuntu y Windows](https://github.com/MiltonJoel/Calificador-Examenes/actions/workflows/tests.yml/badge.svg)](https://github.com/MiltonJoel/Calificador-Examenes/actions/workflows/tests.yml)
 
-![tests](https://github.com/MiltonJoel/Calificador-Examenes/actions/workflows/tests.yml/badge.svg)
+## Probalo con una hoja real
+
+Después de la [instalación](#instalación), ejecutá este comando desde la raíz del repositorio.
+
+```bash
+calificador tests/imagenes/hoja_b_foto1.jpg --clave respuestas_correctas.json
+```
+
+![Hoja B corregida pregunta por pregunta. 10 aciertos, 14 errores y 2 respuestas en blanco. Nota de 3,85 sobre 10.](docs/hoja-b.svg)
+
+La tabla compara la lectura de la [primera foto](tests/imagenes/hoja_b_foto1.jpg)
+con la [clave de ejemplo](respuestas_correctas.json). Las preguntas **7 y 20**
+quedaron en blanco (`X`). La [segunda foto](tests/imagenes/hoja_b_foto2.jpg)
+muestra la misma hoja desde otro ángulo y devuelve las mismas 26 respuestas.
+El puntaje corresponde a la hoja corregida. Para comprobar la precisión de la
+lectura, los [tests](tests/test_omr.py) comparan cada marca con una transcripción manual.
 
 ## Cómo funciona
 
@@ -55,7 +68,7 @@ Es un JSON con una letra por pregunta, en orden:
 ```
 
 - Puede tener menos preguntas que la hoja (se califican solo las primeras); no
-  puede tener más de 26.
+  puede superar la cantidad de filas indicada (26 por defecto).
 - Las letras se aceptan en mayúscula o minúscula.
 - Por defecto se busca `respuestas_correctas.json` en la carpeta actual y, si no
   está, junto al programa. Hay uno de ejemplo en la raíz del repo.
@@ -77,14 +90,20 @@ múltiples y la nota sobre 10. **Cambiar clave** permite elegir otro JSON.
 ### Desde la línea de comandos
 
 ```bash
-calificador foto1.jpg foto2.jpg --clave respuestas_correctas.json
+calificador tests/imagenes/hoja_b_foto1.jpg
 ```
 
 ```
-foto1.jpg
+tests/imagenes/hoja_b_foto1.jpg
   Respuestas: B C D E B C X A C D E C C A E B C A D X B D A E C A
   Correctas: 10/26  Incorrectas: 14  En blanco: 2  Múltiples: 0
   Nota: 3.85 / 10
+```
+
+Este comando procesa dos fotos y guarda los resultados en un único archivo JSON.
+
+```bash
+calificador tests/imagenes/hoja_a.jpg tests/imagenes/hoja_b_foto1.jpg --json > resultados.json
 ```
 
 | Opción | Para qué |
@@ -103,7 +122,7 @@ se pudo leer (las demás se califican igual).
 from calificador import calificar_imagen, cargar_clave
 
 clave = cargar_clave("respuestas_correctas.json")
-resultado = calificar_imagen("foto.jpg", clave)
+resultado = calificar_imagen("tests/imagenes/hoja_b_foto1.jpg", clave)
 print(resultado.nota, resultado.respuestas)
 ```
 
@@ -119,8 +138,8 @@ Los tests corren el lector sobre las tres fotos reales de `tests/imagenes/` (con
 las respuestas verificadas a ojo) y sobre hojas sintéticas dibujadas con OpenCV
 para cubrir filas en blanco, marcas dobles, perspectiva inclinada y otras
 cantidades de preguntas. También cubren la clave, la nota y la línea de comandos.
-GitHub Actions los corre en Ubuntu y Windows con Python 3.12 y 3.13 en cada push
-y pull request.
+GitHub Actions los corre en Ubuntu y Windows con Python 3.12 y 3.13 en cada
+push a `main` y en cada pull request.
 
 ## Armar el ejecutable (.exe)
 
@@ -146,6 +165,8 @@ app.py             entrada para PyInstaller
 ```
 
 ## Limitaciones conocidas
+
+- Las tres fotos de prueba corresponden a dos hojas distintas. Si vas a usar otro formulario, verificá primero las lecturas a mano, en especial las marcas tenues y dobles.
 
 - La foto tiene que mostrar la tabla entera, con sus 4 esquinas, y con buena luz.
 - La posición de las burbujas está fija en `omr.py` (`ROI_X_INICIO`, `ROI_X_FIN`).

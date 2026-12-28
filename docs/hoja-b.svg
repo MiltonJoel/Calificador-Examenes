@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="346" viewBox="0 0 896 346" font-family="Arial, sans-serif">
+<title>Hoja B · 10 aciertos de 26. En blanco las preguntas 7 y 20.</title>
+<rect width="896" height="346" rx="14" fill="#101d30"/>
+<text x="26" y="40" font-size="24" font-weight="bold" fill="#ffffff">Hoja B</text>
+<text x="158" y="39" font-size="18" fill="#65e0be">10 correctas</text>
+<text x="310" y="39" font-size="18" fill="#ffb8a8">14 incorrectas</text>
+<text x="480" y="39" font-size="18" fill="#ffdb83">2 en blanco</text>
+<text x="867" y="41" font-size="25" font-weight="bold" text-anchor="end" fill="#ffffff">3,85 / 10</text>
+<path d="M26 62H870" stroke="#40516a"/>
+<text x="26" y="95" font-size="17" fill="#cad7ea">Pregunta</text>
+<text x="26" y="136" font-size="17" fill="#cad7ea">Lectura</text>
+<text x="26" y="174" font-size="17" fill="#cad7ea">Clave</text>
+<g transform="translate(157 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">1</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">B</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(214 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">2</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(271 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">3</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">D</text>
+<text y="79" font-size="19" fill="#eff5ff">D</text></g>
+<g transform="translate(328 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">4</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">E</text>
+<text y="79" font-size="19" fill="#eff5ff">E</text></g>
+<g transform="translate(385 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">5</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">B</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(442 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">6</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(499 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">7</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffdb83"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">X</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(556 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">8</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">A</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(613 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">9</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(670 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">10</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">D</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(727 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">11</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">E</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(784 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">12</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(841 95)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">13</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">E</text></g>
+<text x="26" y="227" font-size="17" fill="#cad7ea">Pregunta</text>
+<text x="26" y="268" font-size="17" fill="#cad7ea">Lectura</text>
+<text x="26" y="306" font-size="17" fill="#cad7ea">Clave</text>
+<g transform="translate(157 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">14</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">A</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(214 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">15</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">E</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(271 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">16</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">B</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(328 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">17</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(385 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">18</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">A</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(442 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">19</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">D</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(499 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">20</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffdb83"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">X</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(556 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">21</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">B</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(613 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">22</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">D</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+<g transform="translate(670 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">23</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#65e0be"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">A</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(727 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">24</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">E</text>
+<text y="79" font-size="19" fill="#eff5ff">A</text></g>
+<g transform="translate(784 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">25</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">C</text>
+<text y="79" font-size="19" fill="#eff5ff">B</text></g>
+<g transform="translate(841 227)" text-anchor="middle">
+<text font-size="16" fill="#a5bbd5">26</text>
+<rect x="-21" y="13" width="42" height="40" rx="7" fill="#ffb8a8"/>
+<text y="41" font-size="21" font-weight="bold" fill="#101d30">A</text>
+<text y="79" font-size="19" fill="#eff5ff">C</text></g>
+</svg>
